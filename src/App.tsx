@@ -23,10 +23,13 @@ export default function App() {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
         const parsed = JSON.parse(saved);
-        if (parsed && typeof parsed.avatarUrl === 'string' && parsed.avatarUrl.startsWith('/src/assets/')) {
-          parsed.avatarUrl = initialProfile.avatarUrl;
+        if (parsed && typeof parsed === 'object') {
+          const merged = { ...initialProfile, ...parsed };
+          if (typeof merged.avatarUrl === 'string' && merged.avatarUrl.startsWith('/src/assets/')) {
+            merged.avatarUrl = initialProfile.avatarUrl;
+          }
+          return merged;
         }
-        return parsed;
       }
     } catch {
       // fallback to initial
