@@ -22,7 +22,11 @@ export default function App() {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
       if (saved) {
-        return JSON.parse(saved);
+        const parsed = JSON.parse(saved);
+        if (parsed && typeof parsed.avatarUrl === 'string' && parsed.avatarUrl.startsWith('/src/assets/')) {
+          parsed.avatarUrl = initialProfile.avatarUrl;
+        }
+        return parsed;
       }
     } catch {
       // fallback to initial

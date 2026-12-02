@@ -1,4 +1,9 @@
 import { Profile, Project, ServiceItem, ExperienceItem, EducationItem, Testimonial } from '../types';
+import heroPortrait from '../assets/images/ditta_hero_portrait_1790214584170.jpg';
+import projectFintechApp from '../assets/images/project_fintech_app_1790214611045.jpg';
+import projectBrandIdentity from '../assets/images/project_brand_identity_1790214599253.jpg';
+import projectCreativeDirection from '../assets/images/project_creative_direction_1790214623697.jpg';
+import testimonialClientPortrait from '../assets/images/testimonial_client_portrait_1790214635318.jpg';
 
 export const initialProfile: Profile = {
   name: "Ditta Aryuni",
@@ -16,7 +21,7 @@ export const initialProfile: Profile = {
   availabilityEn: "Available for Strategic Advisory & Selected Q3/Q4 Projects",
   email: "dittaaryuni09@gmail.com",
   phone: "+62 812-9840-5231",
-  avatarUrl: "/src/assets/images/ditta_hero_portrait_1790214584170.jpg",
+  avatarUrl: heroPortrait,
   socialLinks: {
     linkedin: "https://linkedin.com/in/dittaaryuni",
     instagram: "https://instagram.com/dittaaryuni",
@@ -101,7 +106,7 @@ export const defaultProjects: Project[] = [
       "Total AUM onboarded surpassed $18M within the initial quarter post-launch."
     ],
     tags: ["Product Strategy", "Figma Design System", "Fintech UX", "Data Visualization"],
-    imageUrl: "/src/assets/images/project_fintech_app_1790214611045.jpg",
+    imageUrl: projectFintechApp,
     clientQuote: {
       quote: "Ditta adalah perancang langka yang mampu menyeimbangkan kedalaman analitis dan kepekaan estetika tingkat tinggi. Desainnya melipatgandakan kepercayaan investor kami.",
       quoteEn: "Ditta possesses the rare ability to balance rigorous analytical logic with world-class aesthetic nuance. Her design directly elevated investor confidence in our brand.",
@@ -136,7 +141,7 @@ export const defaultProjects: Project[] = [
       "Featured across 6 premiere international architectural journals."
     ],
     tags: ["Brand Architecture", "Editorial Direction", "Packaging", "Art Direction"],
-    imageUrl: "/src/assets/images/project_brand_identity_1790214599253.jpg",
+    imageUrl: projectBrandIdentity,
     clientQuote: {
       quote: "Identitas baru yang dirancang Ditta memberikan bobot kultural dan martabat baru bagi karya-karya kami di mata kolektor mancanegara.",
       quoteEn: "The identity Ditta sculpted instilled profound cultural gravity and sophistication into our creations, opening doors to global collectors.",
@@ -171,7 +176,7 @@ export const defaultProjects: Project[] = [
       "Exclusive distribution placement across 12 prestige contemporary art bookshops."
     ],
     tags: ["Art Direction", "Print Production", "Typography", "Editorial Grid"],
-    imageUrl: "/src/assets/images/project_creative_direction_1790214623697.jpg",
+    imageUrl: projectCreativeDirection,
     clientQuote: {
       quote: "Kine bukan sekadar publikasi, melainkan artefak visual yang dibanggakan para kontributor berkat sentuhan kuratorial Ditta.",
       quoteEn: "Kine transcended standard publishing to become a collector's visual artifact, steered by Ditta's immaculate taste.",
@@ -206,7 +211,7 @@ export const defaultProjects: Project[] = [
       "Directly supported client zero-emission targets, offsetting 14 tons of CO2/month."
     ],
     tags: ["Operations UX", "Telemetry Dashboard", "Mobile First", "Ergonomics"],
-    imageUrl: "/src/assets/images/project_fintech_app_1790214611045.jpg",
+    imageUrl: projectFintechApp,
     clientQuote: {
       quote: "Pendekatan Ditta yang berlandaskan riset lapangan langsung di lapangan membuat produk kami benar-benar bekerja bagi para operator harian.",
       quoteEn: "Ditta's grounded, field-tested design methodology transformed our software into a dependable daily asset for drivers.",
@@ -409,7 +414,7 @@ export const defaultTestimonials: Testimonial[] = [
     name: "Reza Prasetya",
     role: "Co-Founder & Chief Product Officer",
     company: "Aura Capital Global",
-    avatarUrl: "/src/assets/images/testimonial_client_portrait_1790214635318.jpg",
+    avatarUrl: testimonialClientPortrait,
     content: "Ditta adalah perancang langka yang mampu menyeimbangkan kedalaman analitis dan kepekaan estetika tingkat tinggi. Desainnya melipatgandakan kepercayaan investor kami dan berhasil membawa AUM platform melampaui $18M dalam 3 bulan pertama.",
     contentEn: "Ditta is a rare breed of designer who operates with equal ease in commercial spreadsheets and exquisite typographic grids. Her redesign cemented immediate trust with high-net-worth investors, driving our onboarded AUM past $18M in 90 days.",
     metric: "+240% Investor Adoption",
@@ -420,7 +425,7 @@ export const defaultTestimonials: Testimonial[] = [
     name: "Hendra Kusuma",
     role: "Founder & Master Craftsman",
     company: "Soma Architectural Living",
-    avatarUrl: "/src/assets/images/testimonial_client_portrait_1790214635318.jpg",
+    avatarUrl: testimonialClientPortrait,
     content: "Transformasi identitas visual yang digagas Ditta membuka pintu bagi kami untuk masuk ke pasar Tokyo dan Milan. Kami tidak lagi dipandang sebagai sekadar produsen lokal, melainkan atelier desain bertaraf internasional.",
     contentEn: "The brand transformation engineered by Ditta unlocked international wholesale relationships in Tokyo and Milan. We are no longer positioned as a local producer, but as an internationally recognized design atelier.",
     metric: "+185% International Wholesale",
@@ -431,7 +436,7 @@ export const defaultTestimonials: Testimonial[] = [
     name: "Maya Dewanti",
     role: "Editor-in-Chief & Founder",
     company: "Kine Culture Collective",
-    avatarUrl: "/src/assets/images/testimonial_client_portrait_1790214635318.jpg",
+    avatarUrl: testimonialClientPortrait,
     content: "Standar ketelitian Ditta terhadap tata letak, ritme spasial, dan narasi visual adalah yang terbaik yang pernah saya temui. Setiap halaman yang ia sentuh terasa memiliki jiwa dan berbobot kultural tinggi.",
     contentEn: "Ditta's mastery over spatial pacing, typographic hierarchy, and visual storytelling is unparalleled. Every spread she curates carries both immense cultural weight and contemporary elegance.",
     metric: "Sold Out 3 Editions",
